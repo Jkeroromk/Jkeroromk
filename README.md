@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:64748b&height=200&section=header&text=Jkeroro&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Zexin%20Zou&descSize=16&descAlignY=58" width="100%" alt="Jkeroro banner" />
+  <img src="assets/jkeroro-banner.png" width="100%" alt="Jkeroro" />
 </p>
 
 <p align="center">
