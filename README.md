@@ -93,8 +93,8 @@ My personal site and portfolio — where my projects, music and 3D experiments l
 ## GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jkeroromk&show_icons=true&count_private=true&title_color=64748b&text_color=ffffff&icon_color=ffffff&bg_color=000000&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jkeroromk&layout=compact&langs_count=8&title_color=64748b&text_color=ffffff&bg_color=000000&hide_border=true" alt="Top languages" />
+  <img height="165" src="profile/stats.svg" alt="GitHub stats" />
+  <img height="165" src="profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
