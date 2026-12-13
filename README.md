@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <b>English</b> · <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
   <a href="https://jkeroro.com"><img src="https://img.shields.io/badge/jkeroro.com-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="jkeroro.com" /></a>
   <a href="https://www.github.com/Jkeroromk"><img src="https://img.shields.io/github/followers/Jkeroromk?logo=github&style=for-the-badge&color=ffffff&labelColor=000000" alt="GitHub followers" /></a>
   <a href="https://www.twitch.tv/jkerorozz"><img src="https://img.shields.io/twitch/status/jkerorozz?logo=twitch&style=for-the-badge&color=ffffff&labelColor=000000&label=TWITCH" alt="Twitch status" /></a>
